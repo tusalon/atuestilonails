@@ -1,20 +1,20 @@
 {
-  "name": "Salon Estilo Estela",
-  "short_name": "Salon",
+  "name": "A tu estilo nails",
+  "short_name": "A",
   "description": "Uñas y belleza - Tu espacio de cuidado personal",
-  "start_url": "/salon-estilo-estela/",
-  "scope": "/salon-estilo-estela/",
+  "start_url": "/a-tu-estilo-nails/",
+  "scope": "/a-tu-estilo-nails/",
   "display": "standalone",
   "background_color": "#ec4899",
   "theme_color": "#ec4899",
   "icons": [
     {
-      "src": "/salon-estilo-estela/icons/icon-192x192.png",
+      "src": "/a-tu-estilo-nails/icons/icon-192x192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/salon-estilo-estela/icons/icon-512x512.png",
+      "src": "/a-tu-estilo-nails/icons/icon-512x512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
